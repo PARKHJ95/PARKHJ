@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>지렁이 게임</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <h1>지렁이 게임</h1>
+
+    <div class="scoreboard">
+      <div>점수 <strong id="score">0</strong></div>
+      <div>벽 찬스 <strong id="lives">3</strong></div>
+      <div>최고 점수 <strong id="best">0</strong></div>
+    </div>
+
+    <div class="board">
+      <canvas id="canvas" width="400" height="400"></canvas>
+      <div id="overlay" class="overlay">
+        <p id="overlay-title">지렁이 게임</p>
+        <p id="overlay-text">스페이스바 또는 시작 버튼을 누르세요</p>
+        <button id="start-btn" type="button">시작</button>
+      </div>
+    </div>
+
+    <div class="controls" aria-label="방향 버튼">
+      <button type="button" data-dir="up" class="up">▲</button>
+      <button type="button" data-dir="left" class="left">◀</button>
+      <button type="button" data-dir="down" class="down">▼</button>
+      <button type="button" data-dir="right" class="right">▶</button>
+    </div>
+
+    <p class="help">방향키 / WASD: 이동 · 스페이스바: 시작·일시정지</p>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
